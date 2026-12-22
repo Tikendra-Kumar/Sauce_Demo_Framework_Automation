@@ -1,4 +1,4 @@
-const base = require('@playwright/test');
+const base = require('@playwright/tests');
 const { LoginPage } = require('../pages/LoginPage');
 const { InventoryPage } = require('../pages/InventoryPage');
 const { CartPage } = require('../pages/CartPage');
