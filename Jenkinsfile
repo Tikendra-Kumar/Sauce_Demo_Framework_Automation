@@ -14,6 +14,14 @@ pipeline {
                 checkout scm
             }
         }
+        stage('Execute Playwright Tests') {
+    steps {
+        dir('saucedemo-framework') {
+            bat 'npx playwright test'
+        }
+    }
+}
+
 
         stage('Install Dependencies') {
             steps {
